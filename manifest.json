@@ -1,0 +1,29 @@
+{
+ "name": "Credo em Cruz",
+ "short_name": "Credo em Cruz",
+ "lang": "pt-PT",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#fdebdd",
+ "theme_color": "#fdebdd",
+ "icons": [
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "icone-180.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  }
+ ]
+}
